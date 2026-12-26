@@ -1,0 +1,40 @@
+import { scales } from './scales'
+import type { GanttTheme } from './theme.types'
+
+export const darkTheme: GanttTheme = {
+  ...scales,
+  colorScheme: 'dark',
+  colors: {
+    surface: '#1a1d24',
+    surfaceMuted: '#232730',
+    surfaceHover: '#2d323d',
+    text: '#eceef2',
+    textMuted: '#a5adbb',
+    border: '#383e4a',
+    borderStrong: '#7f8898',
+    accent: '#8db0ff',
+    accentText: '#101828',
+    accentSoft: '#293a63',
+    danger: '#ff9d96',
+    dangerSoft: '#45211f',
+    warning: '#f5bd6b',
+    warningSoft: '#43300f',
+    nonWorking: '#22262e',
+    bar: '#2c4378',
+    barProgress: '#3d5da8',
+    barBorder: '#8db0ff',
+    criticalBar: '#5c2b28',
+    criticalProgress: '#8a3c37',
+    criticalBorder: '#ff9d96',
+    summary: '#c3c9d4',
+    milestone: '#c4a6ff',
+    baseline: '#7f8898',
+    link: '#a5adbb',
+    today: '#ff7a70',
+    backdrop: 'rgb(0 0 0 / 65%)',
+  },
+  shadow: {
+    raised: '0 1px 3px rgb(0 0 0 / 45%)',
+    floating: '0 8px 28px rgb(0 0 0 / 55%)',
+  },
+}

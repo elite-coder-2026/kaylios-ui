@@ -1,0 +1,6 @@
+export { ganttColumns } from './components/TaskGrid/columns'
+export * from './engine/index.ts'
+export { GanttChart } from './GanttChart'
+export type * from './GanttChart.types'
+export { darkTheme } from './theme/darkTheme'
+export { lightTheme } from './theme/lightTheme'
